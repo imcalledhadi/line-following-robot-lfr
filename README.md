@@ -16,9 +16,9 @@ An autonomous **Line Following Robot** engineered with **Arduino Nano**, **L298 
 
 ## 📂 Repository Contents
 
-- `pcb/` — Proteus project (`LFR PCB.pdsprj`), printable layout (`LFR PCB.pdf`), and board render (`LFR PCB.png`)
-- `media/` — Assembled robot photos & hardware build shots
+- `pcb/` - Proteus project (`LFR PCB.pdsprj`), printable layout (`LFR PCB.pdf`), and board render (`LFR PCB.png`)
+- `media/` - Assembled robot photos & hardware build shots
 
 ## 👤 Author
 
-- **Muhammad Abdul Hadi** (`FA23-BCE-056`) — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
