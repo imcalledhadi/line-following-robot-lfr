@@ -4,8 +4,9 @@ An autonomous **Line Following Robot** engineered with **Arduino Nano**, **L298 
 
 ![LFR Prototype](media/LFR.jpg)
 
-## 🛠️ Hardware & Design Highlights
+## 🛠️ Hardware & Software Versions
 
+- **EDA / PCB Software:** **Proteus `8.13+`** (`.pdsprj` `RELEASE="813"`, `FILEVER="830"`)
 - **Controller:** Arduino Nano
 - **Motor Driver:** L298N Dual H-Bridge
 - **Sensors:** 5-channel IR LED + Photodiode array with comparator signal conditioning
